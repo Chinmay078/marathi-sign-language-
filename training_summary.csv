@@ -1,0 +1,2 @@
+model_name,date,test_accuracy,num_classes,num_samples
+marathi_sign_model.h5,2025-07-16 19:01:05,1.0,54,33005
